@@ -1,0 +1,25 @@
+# Danilo Damata — Psicólogo e Neuropsicólogo em Araucária (PR)
+
+> Site de Danilo Damata, psicólogo (CRP 08/39822), neuropsicólogo e professor acadêmico, fundador e diretor da Clínica Alma. Faz avaliação neuropsicológica de TEA (Autismo), TDAH, deficiência intelectual, dificuldades de aprendizagem, altas habilidades/superdotação e transtornos da personalidade, além de Terapia Cognitivo-Comportamental. Atendimento em Araucária – PR.
+
+## Páginas
+
+- [Início](https://danilodamata.com/): apresentação, especialidades, como funciona o agendamento e agenda online.
+- [Sobre](https://danilodamata.com/about.html): trajetória, formação, atuação como professor e a Clínica Alma.
+- [Serviços](https://danilodamata.com/services.html): cada tipo de avaliação e a Terapia Cognitivo-Comportamental, explicados.
+- [Contato](https://danilodamata.com/contact.html): endereço, telefone/WhatsApp, e-mail, mapa e formulário.
+- [Blog](https://danilodamata.com/blog/): artigos sobre TDAH, Autismo, aprendizagem e saúde emocional.
+- [Política de Privacidade](https://danilodamata.com/privacy.html): como os dados pessoais são tratados (LGPD).
+
+## Agendamento e contato
+
+- [Agenda online](https://danilodamata.com/#agenda): escolha de dia e horário para a avaliação.
+- [WhatsApp](https://wa.me/554199807930): +55 (41) 9980-7930.
+- E-mail: damatamarinho@outlook.com
+- Endereço: R. Edmundo Gonçalves Ferreira, 1027 – Vila Nova, Araucária – PR, 83703-282.
+
+## Outros
+
+- [Versão em Markdown da página inicial](https://danilodamata.com/index.md)
+- [Avaliações no Google](https://maps.app.goo.gl/TCaXZtfhGJM9uJQ29)
+- [Canal no YouTube "Conta pra mim tua história"](https://www.youtube.com/@contapramimtuahistoria)

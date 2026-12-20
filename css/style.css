@@ -1280,3 +1280,9 @@ textarea.form-control { resize: vertical; min-height: 120px; }
 .center { text-align: center; }
 
 .mt-lg { margin-top: 48px; }
+
+/* ============ Legal (Política de Privacidade) ============ */
+.legal-text { max-width: 760px; }
+.legal-text h2 { font-size: 1.4rem; margin: 36px 0 12px; }
+.legal-text ul { padding-left: 1.2rem; list-style: disc; }
+.legal-text li { margin-bottom: 10px; }
