@@ -11,7 +11,7 @@
   </FilesMatch>
   # Página inicial: aponta para o llms.txt e para a versão em Markdown
   <FilesMatch "^index\.html$">
-    Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\""
+    Header set Link '</llms.txt>; rel="alternate"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"'
     Header append Vary Accept
   </FilesMatch>
 </IfModule>
