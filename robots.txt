@@ -1,0 +1,10 @@
+# danilodamata.com
+# Busca e respostas de assistentes de IA: sim. Uso para treinar modelos de IA: não.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /blog/admin/
+Disallow: /php/
+
+Sitemap: https://danilodamata.com/sitemap.xml
+Sitemap: https://danilodamata.com/blog/sitemap.xml

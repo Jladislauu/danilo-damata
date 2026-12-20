@@ -1,0 +1,24 @@
+# Prontidão para agentes de IA (ver llms.txt e index.md)
+
+# Arquivos .md servidos como Markdown e fora do índice dos buscadores
+<IfModule mod_mime.c>
+  AddType "text/markdown; charset=utf-8" .md
+  AddCharset utf-8 .txt
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.md$">
+    Header set X-Robots-Tag "noindex"
+  </FilesMatch>
+  # Página inicial: aponta para o llms.txt e para a versão em Markdown
+  <FilesMatch "^index\.html$">
+    Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\""
+    Header append Vary Accept
+  </FilesMatch>
+</IfModule>
+
+# Agente que pede Markdown (Accept: text/markdown) na página inicial recebe o index.md
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^(index\.html)?$ /index.md [L]
+</IfModule>
